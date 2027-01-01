@@ -34,3 +34,8 @@ Project setup is based on the Spring guide [Building a RESTful Web Service](http
 
 This repository is also helping me learn GitHub branches, commits, and pull requests.
 
+## Project Updates
+
+- Improved project documentation.
+- Practising Git and GitHub.
+- Learning Java Spring Boot and REST API development.
